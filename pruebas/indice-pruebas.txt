@@ -1,18 +1,18 @@
-firma=5YIYYrz97Bsz2z8+cLSbISXN/i0YtAkWdsJRVnPLkaTlxbnu4TLHHJvm/+TU7EbJgC48kvql924pMm2PLMhgBg==
+firma=q5zu5G9aMtOuqgkD5JTjaV8p9Erw40CV0cCKC6i8Q1yqRKUEEcksDgJwfMDptArQE+JaL35H2/VAH8QHemnzAQ==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=13.0
+version=13.1
 fecha=2026-12-30
-archivo=codecinis-13.0.jar
-tamano=21391048
-sha256=745490f8d467aeb8b6396225934387bf0dea1421ad3563e1d3605a005053622b
+archivo=codecinis-13.1.jar
+tamano=21469847
+sha256=39bbb6e19a045ae539007e5e49c5a2dd0c5df9b8dc5f2c9d62a6a7209d8bdf8a
 datos=2
-nota.1=Objetos con dibujo propio, y gente con su grimorio.
-nota.2=La Cronica: el libro anota que paso y quien lo conto.
-nota.3=El altar entra en una carta. Y hay cosas que no se anuncian.
-parche.desde=12.7
-parche.archivo=codecinis-12.7-a-13.0.parche
-parche.tamano=4114574
-parche.sha256=509ffe28bf4811e67759c2c2123860801be7cc5eca3db4437b5cf16bc7b9263b
+nota.1=El libro dice siempre que hacer, y tiene pestanas.
+nota.2=Los botones cambian segun lo que miras. Y dejas huellas.
+nota.3=Lo que cortas con tijeras se recoge y se guarda.
+parche.desde=13.0
+parche.archivo=codecinis-13.0-a-13.1.parche
+parche.tamano=1327448
+parche.sha256=a4d768397269695b4b4a7f4ac29490c24424edc534ee1518cc28d121064cd425
