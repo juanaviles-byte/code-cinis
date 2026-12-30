@@ -1,18 +1,18 @@
-firma=oTeWJXFfqIF+KrSHJHus2otiK+ejK2tWCSEEac8MKBL7h6MW76IbrGIoSccpz3APMWObb60xeAAr/rvYxiyTDw==
+firma=5YIYYrz97Bsz2z8+cLSbISXN/i0YtAkWdsJRVnPLkaTlxbnu4TLHHJvm/+TU7EbJgC48kvql924pMm2PLMhgBg==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=12.7
-fecha=2026-12-29
-archivo=codecinis-12.7.jar
-tamano=18273366
-sha256=05b1329b046fe0075506aa92fb48bc8aa2140cb9724b092ec99ba1de1bbbd7fe
+version=13.0
+fecha=2026-12-30
+archivo=codecinis-13.0.jar
+tamano=21391048
+sha256=745490f8d467aeb8b6396225934387bf0dea1421ad3563e1d3605a005053622b
 datos=2
-nota.1=Los lugares recuerdan como los trataste.
-nota.2=Agachado, quieto y con el libro en la mano, los escuchas.
-nota.3=Tambien crecen cosas solas, lejos de lo que construyas.
-parche.desde=12.6
-parche.archivo=codecinis-12.6-a-12.7.parche
-parche.tamano=396802
-parche.sha256=923f1f54fa341ce39dfc90b645a2979c6f6a6aae0e7cc4c5ca9433d714677d88
+nota.1=Objetos con dibujo propio, y gente con su grimorio.
+nota.2=La Cronica: el libro anota que paso y quien lo conto.
+nota.3=El altar entra en una carta. Y hay cosas que no se anuncian.
+parche.desde=12.7
+parche.archivo=codecinis-12.7-a-13.0.parche
+parche.tamano=4114574
+parche.sha256=509ffe28bf4811e67759c2c2123860801be7cc5eca3db4437b5cf16bc7b9263b
