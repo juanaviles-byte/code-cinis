@@ -1,18 +1,18 @@
-firma=uczMWUSQqZ6TRbX1tp4bznxopj70TLhK3alSXFFeaCsoNJVwwOWlFjsV0uW6S5uqVwYrosvD/iaE+7xAa5zJDQ==
+firma=oTeWJXFfqIF+KrSHJHus2otiK+ejK2tWCSEEac8MKBL7h6MW76IbrGIoSccpz3APMWObb60xeAAr/rvYxiyTDw==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=12.6
+version=12.7
 fecha=2026-12-29
-archivo=codecinis-12.6.jar
-tamano=18183191
-sha256=2bab9ff26845cc508f2d0479093c18d268e8c50415f55713ae6824578b9554dd
+archivo=codecinis-12.7.jar
+tamano=18273366
+sha256=05b1329b046fe0075506aa92fb48bc8aa2140cb9724b092ec99ba1de1bbbd7fe
 datos=2
-nota.1=Duelo de invocadores: tus cartas se vuelven criaturas.
-nota.2=Juega contra el libro, o frente a otra persona con L2.
-nota.3=El lugar donde estas se vuelve la arena.
-parche.desde=12.5
-parche.archivo=codecinis-12.5-a-12.6.parche
-parche.tamano=462734
-parche.sha256=25a2d3d9ed825ceee87707014641f5563c939bb60c6950568fbe24ecaeb04499
+nota.1=Los lugares recuerdan como los trataste.
+nota.2=Agachado, quieto y con el libro en la mano, los escuchas.
+nota.3=Tambien crecen cosas solas, lejos de lo que construyas.
+parche.desde=12.6
+parche.archivo=codecinis-12.6-a-12.7.parche
+parche.tamano=396802
+parche.sha256=923f1f54fa341ce39dfc90b645a2979c6f6a6aae0e7cc4c5ca9433d714677d88
