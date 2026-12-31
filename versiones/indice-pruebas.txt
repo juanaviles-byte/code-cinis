@@ -1,18 +1,18 @@
-firma=zPsy2dfekYba5zVGM1ww/TrCmbujKDNcDCLjjjCGD+VBeEkC0rr15hDP+fE68Zlz4Tu3GeSsT+A3k6c8wPFjDQ==
+firma=8U1pOOkOohSwUDgxPCqas99aohxnpF3LFi7/gqcQ8ZRoTizMqXjQk8I/tmHBG59pB04vpJ7sXBEFzGwDk4NdBg==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=16.0
+version=17.0
 fecha=2026-12-31
-archivo=codecinis-16.0.jar
-tamano=23353259
-sha256=beb7cad572d97a5efb433e536cb328208ce3df284a7ef4aefceba24f623eecde
-datos=3
-nota.1=Dos mundos para aprender: tu clase y las mecanicas.
-nota.2=Un aspecto para cada uno, y como pagar la Deuda.
-nota.3=Duelos: manda la vida, y el de grimorios ya se juega.
-parche.desde=15.1
-parche.archivo=codecinis-15.1-a-16.0.parche
-parche.tamano=1631638
-parche.sha256=3cf6a6c4ee9205c20daa42771e6436cb4282d5c8ad90d2811e3be421c5a8ee37
+archivo=codecinis-17.0.jar
+tamano=23980829
+sha256=a2afc87ab732329f6ae2cb390d447b6a6173aef833d5966c7270aa64a3d82b91
+datos=4
+nota.1=Tus actos mueven a los otros libros, y ellos vienen a verte.
+nota.2=Llega el Tarotista, y el Canciller juega ajedrez.
+nota.3=Minerales, objetos, vida y puntero según tu clase.
+parche.desde=16.0
+parche.archivo=codecinis-16.0-a-17.0.parche
+parche.tamano=2567645
+parche.sha256=ca3702df4a0542fc9f0ef10cb4db75ce8ed9d75a45ca684521384cbf9e734554
