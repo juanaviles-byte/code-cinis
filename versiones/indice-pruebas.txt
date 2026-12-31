@@ -1,0 +1,14 @@
+firma=LYyxAINA4C82JgVPwv4RBFmIXre0bv49ScPH4Cfcqlp0K4P5wFbLN9/hGYcR+YqLUwsZ0fl7QsD806F46pplCw==
+formato=1
+mod=codecinis
+minecraft=1.20.1
+canal=pruebas
+version=15.0
+fecha=2026-12-30
+archivo=codecinis-15.0.jar
+tamano=22768958
+sha256=66a6c73817b506f26a08571c513e0f6fdc55e370674b22fca6fe46377f4a361c
+datos=2
+nota.1=Catorce tipos de aldea, y nadie igual a nadie.
+nota.2=Todo el mundo vivo: hongos, pasto, senales y lugares.
+nota.3=Dibujos HD, luz propia, logros y el Canciller del Velo.
