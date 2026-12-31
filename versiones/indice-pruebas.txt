@@ -1,14 +1,14 @@
-firma=LYyxAINA4C82JgVPwv4RBFmIXre0bv49ScPH4Cfcqlp0K4P5wFbLN9/hGYcR+YqLUwsZ0fl7QsD806F46pplCw==
+firma=yv/fOzu8YEBecvyIEcLt/qr1D/XDQ+IpkKb4RfhFgy/8+Sk11dtVSLj3cTIXhHSePgXcpjEDkPNRq+MiItoPBA==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=15.0
-fecha=2026-12-30
-archivo=codecinis-15.0.jar
-tamano=22768958
-sha256=66a6c73817b506f26a08571c513e0f6fdc55e370674b22fca6fe46377f4a361c
+version=15.1
+fecha=2026-12-31
+archivo=codecinis-15.1.jar
+tamano=23004783
+sha256=f6131c840120c3b88b2ce8656f009a026fe1e06b8a9ba416b499828d81488f61
 datos=2
-nota.1=Catorce tipos de aldea, y nadie igual a nadie.
-nota.2=Todo el mundo vivo: hongos, pasto, senales y lugares.
-nota.3=Dibujos HD, luz propia, logros y el Canciller del Velo.
+nota.1=El segundo jugador ya ve sus conjuros en el libro.
+nota.2=Arreglo del cierre al entrar con graficos AMD.
+nota.3=L2 y R2 ya no quedan pegados al soltarlos.
