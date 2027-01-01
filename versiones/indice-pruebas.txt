@@ -1,18 +1,18 @@
-firma=8U1pOOkOohSwUDgxPCqas99aohxnpF3LFi7/gqcQ8ZRoTizMqXjQk8I/tmHBG59pB04vpJ7sXBEFzGwDk4NdBg==
+firma=xdPeV5orrfO2BuXkqCQXjwUGxxBBEdHt5H8n1Sy64sOxHGYwLo0P6QPRfvnH05J45tgJrImp/UrU7FO2KC0HBQ==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=17.0
-fecha=2026-12-31
-archivo=codecinis-17.0.jar
-tamano=23980829
-sha256=a2afc87ab732329f6ae2cb390d447b6a6173aef833d5966c7270aa64a3d82b91
-datos=4
-nota.1=Tus actos mueven a los otros libros, y ellos vienen a verte.
-nota.2=Llega el Tarotista, y el Canciller juega ajedrez.
-nota.3=Minerales, objetos, vida y puntero según tu clase.
-parche.desde=16.0
-parche.archivo=codecinis-16.0-a-17.0.parche
-parche.tamano=2567645
-parche.sha256=ca3702df4a0542fc9f0ef10cb4db75ce8ed9d75a45ca684521384cbf9e734554
+version=17.4
+fecha=2027-01-01
+archivo=codecinis-17.4.jar
+tamano=24618417
+sha256=63ac8ba05f70b1045e829c3104bc737d4d741e68914b756fd7173176f4c9ae59
+datos=5
+nota.1=La luz rebota, el farol da sombra y el vitral pinta el piso.
+nota.2=Animales y monstruos toman los colores de su tierra.
+nota.3=Hay libros por el mundo, y se guardan en la repisa.
+parche.desde=17.0
+parche.archivo=codecinis-17.0-a-17.4.parche
+parche.tamano=2214901
+parche.sha256=eac295701bdb0f2f8f05dbdf8e7c047629e712ec7900803bf9c0e91f77419200
