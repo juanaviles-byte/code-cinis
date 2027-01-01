@@ -1,18 +1,18 @@
-firma=xdPeV5orrfO2BuXkqCQXjwUGxxBBEdHt5H8n1Sy64sOxHGYwLo0P6QPRfvnH05J45tgJrImp/UrU7FO2KC0HBQ==
+firma=quEdTa5xY+gR33ye166skMLIq1EhLHndtzMJRrj9i59+av63W9LRzMCO3sIRzqrzyEosdYld6HPO/OtlFtRoBg==
 formato=1
 mod=codecinis
 minecraft=1.20.1
 canal=pruebas
-version=17.4
+version=17.5
 fecha=2027-01-01
-archivo=codecinis-17.4.jar
-tamano=24618417
-sha256=63ac8ba05f70b1045e829c3104bc737d4d741e68914b756fd7173176f4c9ae59
-datos=5
-nota.1=La luz rebota, el farol da sombra y el vitral pinta el piso.
-nota.2=Animales y monstruos toman los colores de su tierra.
-nota.3=Hay libros por el mundo, y se guardan en la repisa.
-parche.desde=17.0
-parche.archivo=codecinis-17.0-a-17.4.parche
-parche.tamano=2214901
-parche.sha256=eac295701bdb0f2f8f05dbdf8e7c047629e712ec7900803bf9c0e91f77419200
+archivo=codecinis-17.5.jar
+tamano=24681081
+sha256=0bce86618187d46c5a15d8a6fdefb3dc3bb33553bc7ffea28ecc2fc89ecd5c9b
+datos=6
+nota.1=Casas de aldea con puertas dobles y mejores escaleras.
+nota.2=Los aldeanos hablan en primera persona.
+nota.3=Neblina que deja ver, y tres trigos vuelven a ser pan.
+parche.desde=17.4
+parche.archivo=codecinis-17.4-a-17.5.parche
+parche.tamano=2004722
+parche.sha256=76217a7d0f1081e2fde0799cb89a374e2f66208133e70370521e1bbc12ae8d68
